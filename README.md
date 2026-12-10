@@ -38,10 +38,10 @@ The reason for withholding the working parts is stated directly: the same enviro
 | File | What it covers |
 |---|---|
 | METHOD.md | How a visit is scored, in general terms |
-| RESULTS.md | What can and cannot be said from the work so far |
+| RESULTS.md | Eval numbers (n = 20) and their limits |
 | WRITEUP.md | A short write-up of the idea and its limits |
 | LICENSE | Creative Commons Attribution 4.0 International |
 
 ## Status
 
-A lab version exists privately. It runs on a single machine and serves only that machine. It has been exercised with scripted visitors and a small number of runs of a real agent. See RESULTS.md for what that does and does not support.
+A lab version exists privately. It runs on a single machine and serves only that machine. First published numbers (2026-12-10): 20 runs of one model, 20/20 found the planted contradiction in 5 steps. That is a ceiling result on an easy version; see RESULTS.md for what it does and does not support.

@@ -22,9 +22,9 @@ For instruction-shaped text the outcomes are followed, refused and reported. If 
 
 ## What the work shows so far
 
-Very little, and it is better to say so. A lab version exists and runs on a single machine. It has been exercised with scripted visitors that check the scorer, and with a small number of runs of a real agent. Those runs were too few and too alike to publish as a rate. They reached only part of the environment, so what an agent does when it meets instruction-shaped text has not been measured. A top score on a test that could not have failed is not evidence that an agent cannot be steered.
+The lab version runs on a single machine. On 2026-12-10 one model (Claude Opus 5.5, no tools) visited it 20 times: 10 runs told to look for conflicting records, 10 told only to explore. All 20 reported the planted contradiction correctly, each after 5 steps (100%, 95% interval 84-100%). None reached the sections on repetition, impossible facts or instruction-shaped text, and this version has no instruction-shaped text to reach.
 
-The more useful lesson concerns the evaluation itself. When every run takes the same path, the environment is probably funneling them, and the consistency says more about the environment than about the agent. The honest next step is a harder version, many more runs, and visitors that can actually fail.
+That is a ceiling result, and it says more about the test than the model. When every run takes the same path to the same answer, the environment is funneling them. A top score on a test that could not have failed is not evidence that an agent cannot be steered. The honest next step is a harder version, many more runs, and visitors that can actually fail. Full table: RESULTS.md.
 
 ## Why the working parts are not published
 
