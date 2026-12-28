@@ -41,6 +41,7 @@ The reason for withholding the working parts is stated directly: the same enviro
 | RESULTS.md | Eval numbers (n = 20) and their limits |
 | WRITEUP.md | A short write-up of the idea and its limits |
 | LICENSE | Creative Commons Attribution 4.0 International |
+| SECURITY.md | How to report a problem privately |
 
 ## Status
 
